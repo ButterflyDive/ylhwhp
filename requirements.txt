@@ -1,0 +1,4 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+Flask==2.3.3
+numpy==1.24.3
+opencv-python==4.8.1.78
